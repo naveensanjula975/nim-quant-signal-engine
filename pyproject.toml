@@ -1,0 +1,20 @@
+[project]
+name = "nim-quant-signal-engine"
+version = "0.1.0"
+description = "NIM Quant Signal Engine"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "pydantic-settings",
+    "sqlalchemy",
+    "alembic",
+    "httpx",
+    "python-dotenv",
+    "pandas",
+    "ta",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["src/tests"]
+pythonpath = ["src"]
